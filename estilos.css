@@ -20,3 +20,9 @@ footer {
 
 nav a { color: #A7FFEB; margin-right: 15px; text-decoration: none; }
 nav a:hover { text-decoration: underline; }
+
+#novedades article {
+  border-left: 4px solid #0F2942;
+  padding-left: 10px;
+  margin-bottom: 15px;
+}
