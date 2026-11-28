@@ -17,3 +17,6 @@ footer {
   font-size: 0.9em;
   color: #546E7A;
 }
+
+nav a { color: #A7FFEB; margin-right: 15px; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
