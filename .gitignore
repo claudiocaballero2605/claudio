@@ -1,0 +1,10 @@
+# Carpeta de configuracion de Visual Studio Code
+.vscode/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de respaldo y temporales
+*.bak
+*.tmp
